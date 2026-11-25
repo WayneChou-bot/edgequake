@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-16 00:26:16 UTC",
- "git_commit": "d21d6003a47f721c76621bceb245f2fa03a2468d",
+ "generated_at": "2026-11-25 14:05:12 UTC",
+ "git_commit": "925ab9a67b20d25109916dda4c3767fd0cfdac4a",
  "working_tree_dirty": false,
  "environment": {
   "python": "3.11.18",
-  "platform": "Linux-7.0.0-1019-azure-x86_64-with-glibc2.43",
+  "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
   "numpy": "2.4.6",
   "scipy": "1.17.1",
   "pandas": "3.0.5",
@@ -50,8 +50,8 @@
   "outputs/phasenet_cwa_ft.pt": "26da59c137c878890f631f7f76e8e37388f5e1247e1f7366e8ddbafc3b1e7669",
   "outputs/site_terms.json": "6c6b25a74b84101996922a9eed4cba57acb344d548f1b11634ee3eb036652091",
   "outputs/reproduction_report.json": "b9d405eb3047edc8d7368c567dc1e377b9c0e5b52f3f6404f628ae12bca58c74",
-  "docs/audit.json": "3b48807a0f5cd2d6f9e8744251a46c5dfae210cce486d12c58b3ad5ae36f5609",
-  "vercel/audit.json": "3b48807a0f5cd2d6f9e8744251a46c5dfae210cce486d12c58b3ad5ae36f5609",
+  "docs/audit.json": "3f259b601967d712846ed1833ad9e142fb81a7a3dc5e27046082b1b6bd7a6543",
+  "vercel/audit.json": "3f259b601967d712846ed1833ad9e142fb81a7a3dc5e27046082b1b6bd7a6543",
   "docs/index.html": "5a11880134d7e10ab3c7780953011f103e725c382e3d6d4c3720b877b2088d52",
   "vercel/index.html": "5a11880134d7e10ab3c7780953011f103e725c382e3d6d4c3720b877b2088d52",
   "outputs/replay_0403.json": "513dc26599b4a759095d8c656ac98c6eda89823767daa7f7f2e79aa195dd34f1",
@@ -83,6 +83,7 @@
   "outputs/audit_archive/audit_202611061201-EQ2026078-Waveform.txt": "30a4178382371ccc0acdaa866246284b36332b66b279cedf365f3af9e69a14a8",
   "outputs/audit_archive/audit_202611091221-EQ2026079-Waveform.txt": "6d667b5175880b574c420c19c45b0016e1b2f6cc74d7907daf0610a62fbde3aa",
   "outputs/audit_archive/audit_202611160747-EQ2026080-Waveform.txt": "fc99dc8afa4c5eb1413dbe61ebf36066134135bd21e7caeecf78a75acff2e2a9",
+  "outputs/audit_archive/audit_202611251647-EQ2026081-Waveform.txt": "741f26aca02ae5fcb3be6d18212c245f12bcacbdbd4c0af45c9f64f8b34c3de0",
   "outputs/audit_archive/audit_eq2026053.json": "ef61aa70dfcf0ef100400a727cc83398feb4adbeaa057437f70b817dda344527",
   "outputs/audit_archive/audit_eq2026054.json": "58dcb3f9ae68bad30d7499d967c9ea84011efc31f00a8d37658d48006715c4f5",
   "outputs/audit_archive/audit_eq2026055.json": "aea86751c102deff3b7ad1beb2d987931ceadae993538d8b5c8aaa2566da17cd",
@@ -109,6 +110,7 @@
   "outputs/audit_archive/audit_eq2026078.json": "c46fbba09da7b80a2fda3ff317263adc4c2a419de6971d29aa7e28ab01372174",
   "outputs/audit_archive/audit_eq2026079.json": "dde71f472a8e1101e1e7a6039fda28dcff589b6caab917b7762632dfa855ea6a",
   "outputs/audit_archive/audit_eq2026080.json": "f0054fffa9d97a933aa21aace17a8741b8da44f9cf4c5c178701aaf0969e9eca",
+  "outputs/audit_archive/audit_eq2026081.json": "910247eba30eef29f84297be278f4d573c63a8bb5ba85210dacc0497035284ba",
   "outputs/audit_archive/done_202607310058-EQ2026053-Waveform": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "outputs/audit_archive/done_202608130354-EQ2026054-Waveform": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "outputs/audit_archive/done_202608151930-EQ2026055-Waveform": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -135,6 +137,7 @@
   "outputs/audit_archive/done_202611061201-EQ2026078-Waveform": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "outputs/audit_archive/done_202611091221-EQ2026079-Waveform": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "outputs/audit_archive/done_202611160747-EQ2026080-Waveform": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "outputs/audit_archive/done_202611251647-EQ2026081-Waveform": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "outputs/audit_archive/report_eq2026053.md": "83881c5e4ad2a45083ef58efe88914373da7fce34b1650271a0887ce5a31fbf9",
   "outputs/audit_archive/report_eq2026054.md": "0075a184addcd702dcfcacfde23957f7c4f306685921755d084910de9ddf0a96",
   "outputs/audit_archive/report_eq2026055.md": "4118fe6c5283394b2044104c431504165395e83812862f5d6c89c4f891ce0131",
@@ -161,6 +164,7 @@
   "outputs/audit_archive/report_eq2026078.md": "84088b7c0bc1c05e3b1b0481a57c71c1493c511edbf7639d85ef4bccb679a271",
   "outputs/audit_archive/report_eq2026079.md": "fcbcf738cb1145f3fc307f704527ad9fc467a8aea63f027c49ff863b3696cd2e",
   "outputs/audit_archive/report_eq2026080.md": "6e679f6f7fdfcc68f0e309e189f0bdab7ac65f3ad747ae61be1457ed323049c6",
+  "outputs/audit_archive/report_eq2026081.md": "5e73149e5e0c60bf381b3dd695ea60e99e0b0198916198d9e8261ba39c7121f3",
   "outputs/replay_eq2026054.json": "ec39c86b7d103e83e825b102e01c8beba7377521c5aa047bfec01fb2ecec2768",
   "outputs/replay_eq2026055.json": "18dd55ad735ea7696877be0ef92d5aaad33bf743b90bd9f2c498a93d403e5411",
   "outputs/replay_eq2026056.json": "028a2fc1940e73ad3b0adcd46ab96a833b8c1b23c15d9f2edcbd277fd2a57b42",
@@ -185,7 +189,8 @@
   "outputs/replay_eq2026076.json": "038fd3c54244f3da17418b17387fe75d8720f73805e7b2535a4c1419785b9b5c",
   "outputs/replay_eq2026078.json": "c99cc9ce6fb398f0da28944cfd92414941a189a63cc7f6f2270e8fcf62ce7493",
   "outputs/replay_eq2026079.json": "664c7715aa11cf6722ac6e6c9bdf350d9ad19a65985dbeda8de16d8459dff62c",
-  "outputs/replay_eq2026080.json": "0ecb8111040f1e6c18147e994e51dcdb5249b1f79817645dc871e977d2d8c0f9"
+  "outputs/replay_eq2026080.json": "0ecb8111040f1e6c18147e994e51dcdb5249b1f79817645dc871e977d2d8c0f9",
+  "outputs/replay_eq2026081.json": "98aadecde8a388eafcd0232674bf5deb11ad99b50e5bda5e54d1c5e5a32e3d70"
  },
  "audit_content_sha256": {
   "eq2026053": "169db588aedd020c2069217f70eae6ba3234469a15551f4aa38a449bf53a7d82",
@@ -213,7 +218,8 @@
   "eq2026076": "3eadb73d6d21504b45c83d1cd7f63932ed8c4eb9ede403fff9f3ad644c287304",
   "eq2026078": "6912674db59b2ccd57a31bb57eb3e3d0579bb4edac9e0af4c343b05dcf3549aa",
   "eq2026079": "0660cd5561516aa9f6551f322e0f0a228e4b83180af3ff30a3007d19b34700f0",
-  "eq2026080": "8fd98c8766124e6a7277ab0452e52acedebb651e992fea8f8741e2b163b7dbc7"
+  "eq2026080": "8fd98c8766124e6a7277ab0452e52acedebb651e992fea8f8741e2b163b7dbc7",
+  "eq2026081": "e4bbf005dc05f7b98d728b8255ce039729ab09f38b48306ae450f5c45dff3a4c"
  },
  "audit_content_note": "audit record hashed excluding ['report_md', 'report_model'] — since round 7 the FULL record file is also pinned in file_sha256, so this narrower hash is a diagnostic that distinguishes numeric drift from narrative-only change (any change now requires regenerating the summary; summary is the last derived artifact)",
  "audit_cross_check": {
@@ -960,6 +966,38 @@
      "n_frames_rule_met": 0,
      "blockers": [
       "magnitude_intensity_rule_never_met"
+     ]
+    }
+   },
+   "eq2026081": {
+    "t_first_loc_s": 2.8,
+    "first_mag": 5.58,
+    "final_mag": 5.2,
+    "final_err_km": 91.8,
+    "t_eew_s": null,
+    "eew_fired": false,
+    "alert_fired": false,
+    "pws_evidence": {
+     "fired": false,
+     "thresholds": {
+      "pws_rule": "(M>=5.0 & county I>=4) or (M>=6.5 & I>=3)",
+      "quality_gates": {
+       "min_stations": 6,
+       "max_ellipse_km": 80.0,
+       "eew_min_obs_gal": 10.0,
+       "pws_min_obs_gal": 25.0
+      }
+     },
+     "max_mag": 5.72,
+     "max_predicted_county_intensity": 5,
+     "max_observed_pga_gal": 3.8,
+     "n_frames_rule_met": 1,
+     "while_rule_met": {
+      "max_observed_pga_gal": 3.8,
+      "quality_gate_ok_any": true
+     },
+     "blockers": [
+      "observed_pga_ge_25_never_met_while_rule_met"
      ]
     }
    }
