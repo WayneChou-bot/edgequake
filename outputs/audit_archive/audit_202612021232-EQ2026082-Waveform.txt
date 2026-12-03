@@ -1,0 +1,13 @@
+[cwawave] downloading 202612021232-EQ2026082-Waveform ...
+[cwawave] 26 stations | origin 2026-12-02T04:32:19.000000Z UTC | CWA M4.5 @ 24.4/121.9 depth 15.9 km
+[cwawave] P picks 26/26
+[cwawave] wrote /home/runner/work/edgequake/edgequake/outputs/replay_eq2026082.json
+[audit] site terms: 737 stations
+[audit] ---- post-hoc arrival-time replay (lower bounds; latency not modeled) ----
+[audit] first location : origin+5.7s
+[audit] first magnitude: origin+9.7s  M5.2 (CWA M4.5) err 6 km
+[audit] final estimate : M4.71 err 16 km @ 26 stations
+[audit] EEW criteria   : never  (CWA issuance rule: M>=4.5 & predicted I>=3; not comparable with official issuance times)
+[audit] PWS criteria   : never
+[audit] CWA report sent: 2026-12-02T12:46:38+8:00 (waveform publication delay varies; CWA marks this dataset's cadence as irregular)
+[audit] wrote audit_eq2026082.json
