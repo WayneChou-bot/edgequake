@@ -1,15 +1,99 @@
 {
  "summary": {
-  "n_events": 29,
+  "n_events": 30,
   "mean_abs_dmag": 0.26,
-  "mean_err_km": 37.1,
-  "mean_t_first_loc_s": 5.8,
+  "mean_err_km": 35.9,
+  "mean_t_first_loc_s": 5.7,
   "mean_t_eew_s": 12.1,
   "n_eew_fired": 13,
   "n_alert_fired": 3,
-  "n_report_sent": 29
+  "n_report_sent": 30
  },
  "events": [
+  {
+   "id": "eq2026084",
+   "origin_utc": "2026-12-30T21:41:19.000000Z",
+   "cwa": {
+    "mag": 4.2,
+    "lat": 24.39,
+    "lon": 121.83,
+    "depth_km": 11.0
+   },
+   "n_stations": 23,
+   "n_picks": 23,
+   "t_first_loc_s": 5.2,
+   "t_first_mag_s": 7.2,
+   "first_mag": 4.57,
+   "final_mag": 4.41,
+   "final_err_km": 2.7,
+   "t_eew_s": null,
+   "exposure": {
+    "i3": 40195,
+    "i4": 9101,
+    "i5": 2613
+   },
+   "pop_version": "WorldPop 2026 R2025A",
+   "similar": [
+    {
+     "t": "1978-05-30T15:09",
+     "mag": 5.0,
+     "depth": 2.0,
+     "d_km": 18.3,
+     "place": "48 km SSE of Yilan, Taiwan",
+     "zh": null,
+     "score": 2.12
+    },
+    {
+     "t": "2018-02-04T13:12",
+     "mag": 5.0,
+     "depth": 10.2,
+     "d_km": 27.2,
+     "place": "25 km NNE of Hualien City, Taiwan",
+     "zh": null,
+     "score": 2.29
+    },
+    {
+     "t": "2009-01-03T22:04",
+     "mag": 5.0,
+     "depth": 9.9,
+     "d_km": 28.5,
+     "place": "25 km NE of Hualien City, Taiwan",
+     "zh": null,
+     "score": 2.32
+    }
+   ],
+   "eew_fired": false,
+   "alert_fired": false,
+   "pws_evidence": {
+    "fired": false,
+    "thresholds": {
+     "pws_rule": "(M>=5.0 & county I>=4) or (M>=6.5 & I>=3)",
+     "quality_gates": {
+      "min_stations": 6,
+      "max_ellipse_km": 80.0,
+      "eew_min_obs_gal": 10.0,
+      "pws_min_obs_gal": 25.0
+     }
+    },
+    "max_mag": 4.6,
+    "max_predicted_county_intensity": 2,
+    "max_observed_pga_gal": 95.4,
+    "n_frames_rule_met": 0,
+    "blockers": [
+     "magnitude_intensity_rule_never_met"
+    ]
+   },
+   "gate_note": "eew/alert use the live engine's numeric quality gates (GATES), but replayed observed-PGA timing is approximate: a station's record-peak counts once its S-window has passed — not the causally-observed running PGA the live engine uses",
+   "report_sent": "2026-12-31T05:51:54+8:00",
+   "source_zip": {
+    "file": "cwawave_202612310541-EQ2026084-Waveform.zip",
+    "sha256": "595c780c91d42a25691e5aa9ed5c551747d07cae75e45acf4cd7b846f15fd598"
+   },
+   "audited_at": "2026-12-30 23:55:44 UTC",
+   "generated_by_commit": "e6d1ec308c2bc2f9915194c14fb0bfcefa32b433",
+   "report_md": "台灣時間 2026 年 12 月 31 日 上午 5 時 41 分，宜蘭與花蓮交界附近地區發生規模 4.2 地震，震源深度 11.0 公里，震央位於北緯 24.39 度、東經 121.83 度。EdgeQuake 系統在事後重播中，於發震後 5.2 秒完成首次定位，最終震央誤差為 2.7 公里；發震後 7.2 秒輸出首次規模估算為 4.57，後續演進至最終規模 4.41。\n\nPWS 國家級警報未觸發：規模與預估震度組合從未達到發布條件（M≥5.0 且縣市預估震度≥4 級，或 M≥6.5 且≥3 級）；重播期間規模估計最高 M4.6、預估縣市震度最高 2 級（兩極值未必同時出現）。依據 WorldPop 2026 R2025A 圖層與單點源平均地質假設，預估約 40195 人可能感受到震度3以上搖晃。歷史比對顯示最相似事件為 1978-05-30T15:09 發生於 48 km SSE of Yilan, Taiwan 的地震（規模 5.0、深度 2.0 公里）。本報告為實驗性原型系統之自動化重播紀錄，非官方正式警報訊息，且未考量測站採樣與運算延遲，相關時間均為理論下界。\n\n---\n\nAt 05:41 local time on December 31, 2026, an earthquake occurred near the Yilan and Hualien border region at 24.39 N, 121.83 E, with a focal depth of 11.0 km and magnitude 4.2. In this post-hoc replay, EdgeQuake achieved its initial location at origin+5.2s with a final epicenter error of 2.7 km. The initial magnitude estimation was 4.57 at origin+7.2s, which evolved to a final magnitude of 4.41 against the CWA catalog value of 4.2.\n\nThe PWS public alert did not trigger: the magnitude/intensity rule ((M>=5.0 & county intensity>=4) or (M>=6.5 & >=3)) was never met in any single instant — the magnitude estimate peaked at M4.6 and the highest predicted county intensity was 2 (these extremes need not be simultaneous). Based on WorldPop 2026 R2025A data and point-source/average-site assumptions, an estimated ~40195 people may have felt intensity-3+ shaking. The most similar historical event occurred on 1978-05-30T15:09 at 48 km SSE of Yilan, Taiwan (magnitude 5.0, depth 2.0 km). This report is an automated output from a research prototype, not an official notification, and all timestamps represent theoretical lower bounds without telemetry or compute latency.",
+   "report_model": "gemini-3.5-flash"
+  },
   {
    "id": "eq2026083",
    "origin_utc": "2026-12-21T09:23:37.000000Z",
